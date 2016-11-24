@@ -7,5 +7,8 @@ This is about using the Standard Retail Pricing feature of Fannie (CORE-POS). Th
 
 to create a set of Standard Retail Prices that can be applied to items by means of a Price Change Batch.  The idea is to automate as much of the process as possible while making it easy for the buyer to fine-tune the changes before making them live.
 
+A picture from Google+ Photos: [SRP_VSpecific](https://photos.google.com/photo/AF1QipMjEFK0BPuvSfBYxQlQzhml3yKLq_uK2yeACAyw) xxx
+![SRP_VSpec](https://photos.google.com/photo/AF1QipMjEFK0BPuvSfBYxQlQzhml3yKLq_uK2yeACAyw)
+
 
 
